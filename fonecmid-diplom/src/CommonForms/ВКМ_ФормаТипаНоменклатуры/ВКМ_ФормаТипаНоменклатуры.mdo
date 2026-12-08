@@ -3,7 +3,7 @@
   <name>ВКМ_ФормаТипаНоменклатуры</name>
   <synonym>
     <key>ru</key>
-    <value>Форма типа номенклатуры</value>
+    <value>Настройки типа номенклатуры</value>
   </synonym>
   <usePurposes>PersonalComputer</usePurposes>
   <usePurposes>MobileDevice</usePurposes>

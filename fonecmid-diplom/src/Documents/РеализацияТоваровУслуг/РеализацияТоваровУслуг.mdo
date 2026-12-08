@@ -403,15 +403,6 @@
     </attributes>
   </tabularSections>
   <templates uuid="50ebd26f-3b5d-41d1-bfa8-8332c277ea59">
-    <name>Печать</name>
+    <name>ПФ_MXL_Печать</name>
   </templates>
-  <commands uuid="87c80095-3c8b-40c4-bc8e-3caa8b2c6e6b">
-    <name>Печать</name>
-    <group>FormCommandBarImportant</group>
-    <commandParameterType>
-      <types>DocumentRef.РеализацияТоваровУслуг</types>
-    </commandParameterType>
-    <parameterUseMode>Multiple</parameterUseMode>
-    <representation>Auto</representation>
-  </commands>
 </mdclass:Document>

@@ -3,7 +3,7 @@
   <name>ВКМ_ФормаТелеграмБота</name>
   <synonym>
     <key>ru</key>
-    <value>Форма телеграм бота</value>
+    <value>Настройки телеграм бота</value>
   </synonym>
   <usePurposes>PersonalComputer</usePurposes>
   <usePurposes>MobileDevice</usePurposes>

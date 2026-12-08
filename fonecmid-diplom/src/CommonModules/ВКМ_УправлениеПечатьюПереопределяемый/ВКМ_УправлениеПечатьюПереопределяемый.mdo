@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="03e9b45e-ba9c-4bb7-a43b-4c4899e32c2d">
+  <name>ВКМ_УправлениеПечатьюПереопределяемый</name>
+  <synonym>
+    <key>ru</key>
+    <value>ВКМ Управление печатью переопределяемый</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

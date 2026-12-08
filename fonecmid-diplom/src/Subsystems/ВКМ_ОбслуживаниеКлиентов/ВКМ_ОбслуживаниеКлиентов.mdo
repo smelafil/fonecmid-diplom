@@ -13,9 +13,13 @@
   <content>Catalog.ДоговорыКонтрагентов</content>
   <content>Catalog.Контрагенты</content>
   <content>Document.ВКМ_ОбслуживаниеКлиента</content>
-  <content>Catalog.ВКМ_УведомленияТелеграмБоту</content>
   <content>CommonForm.ВКМ_ФормаТелеграмБота</content>
   <content>CommonForm.ВКМ_ФормаТипаНоменклатуры</content>
   <content>Document.РеализацияТоваровУслуг</content>
   <content>DataProcessor.ВКМ_МассовоеСозданиеАктов</content>
+  <content>Role.ВКМ_ЧтениеОбслуживаниеКлиентов</content>
+  <content>Role.ВКМ_МассовоеСозданиеАктов</content>
+  <content>Role.ВКМ_ДобавлениеИзменениеОбслуживаниеКлиента</content>
+  <content>Catalog.Организации</content>
+  <content>Document.ЗаказПокупателя</content>
 </mdclass:Subsystem>
