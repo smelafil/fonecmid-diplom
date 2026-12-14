@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e80603d9-b9f7-477f-8344-8dd4addf7f91">
+  <producedTypes>
+    <objectType typeId="7b9ffcad-5c5d-4b4e-a458-9cf10a53a1f4" valueTypeId="3789febc-f8aa-4e04-aa0e-e69ba30f230f"/>
+    <refType typeId="41062a54-5e7b-497d-a2f2-6301571e3fd0" valueTypeId="ef020592-2b72-400a-9dd7-b529e3dd2829"/>
+    <selectionType typeId="443d7eb3-4616-490e-9b48-3034cef8bc02" valueTypeId="921d2dbe-ea7c-49a2-987a-99873b2da7f9"/>
+    <listType typeId="ef4d6553-eed4-4482-a485-904e65a445c4" valueTypeId="c2837c55-a616-4348-b7e3-1953f0e8019f"/>
+    <managerType typeId="91d0d66e-a46f-42a8-91ac-10304e37d8c6" valueTypeId="cd01ceeb-fdcf-469a-b7cc-06d49ea0d166"/>
+  </producedTypes>
+  <name>ВКМ_НачислениеФиксированнныхПремий</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начисление фиксированнных премий</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ВКМ_НачислениеФиксированнныхПремий.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.ВКМ_ВыполненныеСотрудникомРаботы</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+</mdclass:Document>
