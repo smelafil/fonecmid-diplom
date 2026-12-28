@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c6565d0f-73c9-44ef-aded-c00bdd304c06">
+  <producedTypes>
+    <selectionType typeId="724912e9-cfa9-4e0d-9270-752746f179f4" valueTypeId="e7b8ccba-be75-4545-a799-dc64b17c75cc"/>
+    <listType typeId="02252884-ceb0-4416-b70e-ef56630737cf" valueTypeId="8048aa5c-d961-4ca4-b820-d910a31bc425"/>
+    <managerType typeId="7945a4a4-6e34-478f-80d3-ebad9c82a803" valueTypeId="347e8940-c055-42d6-92d8-173867c31099"/>
+    <recordSetType typeId="10d8dea2-5b56-4857-964e-fe8fba85ee09" valueTypeId="b0d1fcb3-fc07-4bd5-8eca-8e5f2389a89f"/>
+    <recordKeyType typeId="9ce53969-84f3-4a73-893d-29866ed3b137" valueTypeId="11991c28-f981-4a27-a1b9-628c394341f7"/>
+    <recordType typeId="e42b4090-adb3-4fae-af95-5307e05212f2" valueTypeId="02463ce9-b31a-4365-b2e8-ca9db4b5882d"/>
+  </producedTypes>
+  <name>ВКМ_ЗапланированныеОтпуска</name>
+  <synonym>
+    <key>ru</key>
+    <value>Запланированные отпуска (ВКМ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <listPresentation>
+    <key>ru</key>
+    <value>Запланированные отпуска</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Запланированные отпуска</value>
+  </extendedListPresentation>
+  <resources uuid="07e6b9ea-e9bb-4597-9f28-426642088fec">
+    <name>КоличествоДней</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество дней</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="a83f5516-81be-484a-8fe5-95fc051454ea">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

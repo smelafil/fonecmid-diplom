@@ -11,12 +11,20 @@
   <name>ВКМ_ВыполненныеСотрудникомРаботы</name>
   <synonym>
     <key>ru</key>
-    <value>Выполненные сотрудником работы</value>
+    <value>Выполненные сотрудником работы (ВКМ)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <registerType>Turnovers</registerType>
   <dataLockControlMode>Managed</dataLockControlMode>
   <enableTotalsSplitting>true</enableTotalsSplitting>
+  <listPresentation>
+    <key>ru</key>
+    <value>Выполненные сотрудником работы</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Выполненные сотрудником работы</value>
+  </extendedListPresentation>
   <resources uuid="878abf23-e4c7-4dbf-86db-7767e518fed9">
     <name>ЧасовКОплате</name>
     <synonym>

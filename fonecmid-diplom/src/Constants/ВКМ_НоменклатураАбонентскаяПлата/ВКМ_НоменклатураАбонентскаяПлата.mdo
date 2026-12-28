@@ -8,12 +8,16 @@
   <name>ВКМ_НоменклатураАбонентскаяПлата</name>
   <synonym>
     <key>ru</key>
-    <value>Номенклатура абонентская плата</value>
+    <value>Номенклатура абонентская плата (ВКМ)</value>
   </synonym>
   <type>
     <types>CatalogRef.Номенклатура</types>
   </type>
   <useStandardCommands>true</useStandardCommands>
+  <extendedPresentation>
+    <key>ru</key>
+    <value>Номенклатура абонентская плата</value>
+  </extendedPresentation>
   <minValue xsi:type="core:UndefinedValue"/>
   <maxValue xsi:type="core:UndefinedValue"/>
   <dataLockControlMode>Managed</dataLockControlMode>

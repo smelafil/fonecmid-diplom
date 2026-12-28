@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e80603d9-b9f7-477f-8344-8dd4addf7f91">
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e80603d9-b9f7-477f-8344-8dd4addf7f91">
   <producedTypes>
     <objectType typeId="7b9ffcad-5c5d-4b4e-a458-9cf10a53a1f4" valueTypeId="3789febc-f8aa-4e04-aa0e-e69ba30f230f"/>
     <refType typeId="41062a54-5e7b-497d-a2f2-6301571e3fd0" valueTypeId="ef020592-2b72-400a-9dd7-b529e3dd2829"/>
@@ -10,7 +10,7 @@
   <name>ВКМ_НачислениеФиксированнныхПремий</name>
   <synonym>
     <key>ru</key>
-    <value>Начисление фиксированнных премий</value>
+    <value>Начисление фиксированнных премий (ВКМ)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Document.ВКМ_НачислениеФиксированнныхПремий.StandardAttribute.Number</inputByString>
@@ -18,12 +18,65 @@
   <createOnInput>Use</createOnInput>
   <dataLockControlMode>Managed</dataLockControlMode>
   <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Начисление фиксированнных премий </value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Начисление фиксированнных премий </value>
+  </listPresentation>
   <numberType>String</numberType>
   <numberLength>9</numberLength>
   <numberAllowedLength>Variable</numberAllowedLength>
   <checkUnique>true</checkUnique>
   <autonumbering>true</autonumbering>
-  <registerRecords>AccumulationRegister.ВКМ_ВыполненныеСотрудникомРаботы</registerRecords>
+  <registerRecords>AccumulationRegister.ВКМ_ВзаиморасчетыССотрудниками</registerRecords>
+  <registerRecords>CalculationRegister.ВКМ_Удержания</registerRecords>
+  <registerRecords>CalculationRegister.ВКМ_ДополнительныеНачисления</registerRecords>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <tabularSections uuid="b7dcd016-2b78-49ad-b509-4a74d8c6fea8">
+    <producedTypes>
+      <objectType typeId="62f785d2-1c07-436f-800d-4778af05a4fa" valueTypeId="306dba38-8b39-4403-94a5-97c93bf3f25a"/>
+      <rowType typeId="0d187c24-6831-40cf-b953-dba3cb0f3312" valueTypeId="2f2cc9d4-d588-4f52-857c-24aecb148ebd"/>
+    </producedTypes>
+    <name>СписокСотрудников</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список сотрудников</value>
+    </synonym>
+    <attributes uuid="c4eaf74d-2ec4-4456-86d5-703af094521a">
+      <name>Сотрудник</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сотрудник</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Пользователи</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="e2f011ee-fd23-4f37-8984-5a7b568a8056">
+      <name>СуммаПремии</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сумма премии</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
 </mdclass:Document>

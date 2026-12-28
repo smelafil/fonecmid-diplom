@@ -3,7 +3,7 @@
   <name>ВКМ_ЧтениеОбслуживаниеКлиентов</name>
   <synonym>
     <key>ru</key>
-    <value>Чтение обслуживание клиентов</value>
+    <value>Чтение обслуживание клиентов (ВКМ)</value>
   </synonym>
   <comment>Филиппова</comment>
 </mdclass:Role>

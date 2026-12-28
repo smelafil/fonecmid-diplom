@@ -12,12 +12,21 @@
   <name>ВКМ_Удержания</name>
   <synonym>
     <key>ru</key>
-    <value>Удержания</value>
+    <value>Удержания (ВКМ)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <periodicity>Month</periodicity>
+  <basePeriod>true</basePeriod>
   <chartOfCalculationTypes>ChartOfCalculationTypes.ВКМ_Удержания</chartOfCalculationTypes>
   <dataLockControlMode>Managed</dataLockControlMode>
+  <listPresentation>
+    <key>ru</key>
+    <value>Удержания</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Удержания</value>
+  </extendedListPresentation>
   <resources uuid="b6a02701-e61d-43ef-9a4b-29ec397f9046">
     <name>Результат</name>
     <synonym>
@@ -48,25 +57,4 @@
     <maxValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
   </dimensions>
-  <recalculations uuid="98152d6d-dd40-4821-8d3a-83a2ce03ad8a">
-    <producedTypes>
-      <recordType typeId="31992364-73f2-4fb3-b665-a390b76c66c9" valueTypeId="4c552e3a-4ac6-4d88-b055-e67bf0a0fdef"/>
-      <managerType typeId="02eaceb4-2eea-4a54-a5fd-1d9ca57a214a" valueTypeId="ce34bc85-6323-4fd7-b637-d832e496f233"/>
-      <recordSetType typeId="3681f580-55e6-405f-836f-c00af1e0f5fc" valueTypeId="7fc9340b-aa95-498f-a334-f8479d56a45c"/>
-    </producedTypes>
-    <name>ПерерасчетОсновныхНачислений</name>
-    <synonym>
-      <key>ru</key>
-      <value>Перерасчет основных начислений</value>
-    </synonym>
-    <dimensions uuid="f2014893-2c41-4128-b388-f002f6b99e13">
-      <name>Сотрудник</name>
-      <synonym>
-        <key>ru</key>
-        <value>Сотрудник</value>
-      </synonym>
-      <registerDimension>CalculationRegister.ВКМ_Удержания.Dimension.Сотрудник</registerDimension>
-      <leadingRegisterData>CalculationRegister.ВКМ_Удержания.Dimension.Сотрудник</leadingRegisterData>
-    </dimensions>
-  </recalculations>
 </mdclass:CalculationRegister>

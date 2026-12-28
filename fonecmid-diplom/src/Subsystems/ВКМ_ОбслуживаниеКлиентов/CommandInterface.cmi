@@ -78,9 +78,6 @@
       <group>CommandGroup.Документы</group>
       <commands>Document.ЗаказПокупателя.StandardCommand.OpenList</commands>
       <commands>Document.РеализацияТоваровУслуг.StandardCommand.OpenList</commands>
-    </placementFragments>
-    <placementFragments>
-      <group>CommandGroup.Обработки</group>
       <commands>Document.ВКМ_ОбслуживаниеКлиента.StandardCommand.OpenList</commands>
     </placementFragments>
   </commandsPlacement>
@@ -96,9 +93,6 @@
       <group>CommandGroup.Документы</group>
       <commands>Document.ЗаказПокупателя.StandardCommand.OpenList</commands>
       <commands>Document.РеализацияТоваровУслуг.StandardCommand.OpenList</commands>
-    </orderFragments>
-    <orderFragments>
-      <group>CommandGroup.Обработки</group>
       <commands>Document.ВКМ_ОбслуживаниеКлиента.StandardCommand.OpenList</commands>
     </orderFragments>
   </commandsOrder>

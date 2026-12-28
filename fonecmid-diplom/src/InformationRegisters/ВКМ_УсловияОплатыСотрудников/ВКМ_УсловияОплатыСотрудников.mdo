@@ -12,12 +12,28 @@
   <name>ВКМ_УсловияОплатыСотрудников</name>
   <synonym>
     <key>ru</key>
-    <value>Условия оплаты сотрудников</value>
+    <value>Условия оплаты сотрудников (ВКМ)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <editType>InDialog</editType>
   <informationRegisterPeriodicity>Month</informationRegisterPeriodicity>
   <dataLockControlMode>Managed</dataLockControlMode>
+  <recordPresentation>
+    <key>ru</key>
+    <value>Условия оплаты сотрудников</value>
+  </recordPresentation>
+  <extendedRecordPresentation>
+    <key>ru</key>
+    <value>Условия оплаты сотрудников</value>
+  </extendedRecordPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Условия оплаты сотрудников</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Условия оплаты сотрудников</value>
+  </extendedListPresentation>
   <resources uuid="43976d84-dcfa-4917-b18c-4640c62e2b75">
     <name>Оклад</name>
     <synonym>

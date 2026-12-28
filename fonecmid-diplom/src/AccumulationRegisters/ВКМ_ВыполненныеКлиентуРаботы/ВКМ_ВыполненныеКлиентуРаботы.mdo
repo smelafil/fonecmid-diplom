@@ -11,11 +11,19 @@
   <name>ВКМ_ВыполненныеКлиентуРаботы</name>
   <synonym>
     <key>ru</key>
-    <value>Выполненные клиенту работы</value>
+    <value>Выполненные клиенту работы (ВКМ)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <dataLockControlMode>Managed</dataLockControlMode>
   <enableTotalsSplitting>true</enableTotalsSplitting>
+  <listPresentation>
+    <key>ru</key>
+    <value>Выполненные клиенту работы</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Выполненные клиенту работы</value>
+  </extendedListPresentation>
   <resources uuid="e07ab0a9-b67e-43a4-a640-0a77bd4c1d2e">
     <name>КоличествоЧасов</name>
     <synonym>

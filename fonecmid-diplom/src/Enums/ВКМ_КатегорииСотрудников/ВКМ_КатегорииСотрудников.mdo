@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f75474fb-1fb2-42e4-b3c1-67380ba9dfca">
+  <producedTypes>
+    <refType typeId="dc07a4a9-9af6-4e12-a995-fa8592ef08a2" valueTypeId="aa6af63b-9d0c-47a8-ba4e-8af1a48a523d"/>
+    <listType typeId="cdd822bd-144d-49fc-9b7c-33118cbdad88" valueTypeId="d887d622-3f9d-4dd1-af3c-89a60d983e94"/>
+    <managerType typeId="45c1f124-3081-4e9e-9622-eab4638bd9a0" valueTypeId="cdf4cb47-262a-43af-a208-949608484782"/>
+  </producedTypes>
+  <name>ВКМ_КатегорииСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>ВКМ категории сотрудников</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="6219b413-a0f2-456d-8362-19f98261938c">
+    <name>Администрация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Администрация</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b0e4dc44-3076-43ea-9909-9cc90c602e90">
+    <name>Специалист</name>
+    <synonym>
+      <key>ru</key>
+      <value>Специалист</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
