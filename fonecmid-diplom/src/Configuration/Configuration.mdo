@@ -55,9 +55,9 @@
   <subsystems>Subsystem.ПокупкиИПродажи</subsystems>
   <subsystems>Subsystem.СтандартныеПодсистемы</subsystems>
   <subsystems>Subsystem.ВКМ_ОбслуживаниеКлиентов</subsystems>
-  <subsystems>Subsystem.ВКМ_ДобавленныеОбъекты</subsystems>
   <subsystems>Subsystem.ВКМ_Расчеты</subsystems>
   <subsystems>Subsystem.ВКМ_Отчеты</subsystems>
+  <subsystems>Subsystem.ВКМ_ДобавленныеОбъекты</subsystems>
   <styleItems>StyleItem.ВажнаяНадписьШрифт</styleItems>
   <styleItems>StyleItem.ВладелецФайловШрифт</styleItems>
   <styleItems>StyleItem.ВычисленноеПравоДоступаЦвет</styleItems>
@@ -634,6 +634,10 @@
   <roles>Role.ВКМ_МассовоеСозданиеАктов</roles>
   <roles>Role.ВКМ_ДобавлениеИзменениеЗарплатыИОтпусков</roles>
   <roles>Role.ВКМ_ЧтениеЗарплатыИОтпусков</roles>
+  <roles>Role.ВКМ_ЧтениеОтчетаВыработкаСпециалиста</roles>
+  <roles>Role.ВКМ_ЧтениеОтчетаАнализВыставленныхАктов</roles>
+  <roles>Role.ВКМ_ЧтениеОтчетаРасчетыСотрудникам</roles>
+  <roles>Role.ВКМ_ЧтениеОтчетаРасходЗапланированныхОтпусков</roles>
   <commonTemplates>CommonTemplate.ДанныеПечатиОбщиеРеквизиты</commonTemplates>
   <commonTemplates>CommonTemplate.ДанныеПечатиРегистрСимволов</commonTemplates>
   <commonTemplates>CommonTemplate.ИнструкцияКакВыполнитьНастройкуМакетаOfficeOpen</commonTemplates>
@@ -1195,7 +1199,7 @@
   <commonForms>CommonForm.ФормаНастроекОтчета</commonForms>
   <commonForms>CommonForm.ФормаОтчета</commonForms>
   <commonForms>CommonForm.ВКМ_ФормаТелеграмБота</commonForms>
-  <commonForms>CommonForm.ВКМ_ФормаТипаНоменклатуры</commonForms>
+  <commonForms>CommonForm.ВКМ_ФормаНастройкиКонстант</commonForms>
   <catalogs>Catalog.ВариантыОтчетов</catalogs>
   <catalogs>Catalog.ВерсииРасширений</catalogs>
   <catalogs>Catalog.ВерсииФайлов</catalogs>

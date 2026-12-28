@@ -20,10 +20,6 @@
       </visible>
     </visibilityFragments>
     <visibilityFragments>
-      <command>Catalog.ВКМ_УведомленияТелеграмБоту.StandardCommand.OpenList</command>
-      <visible/>
-    </visibilityFragments>
-    <visibilityFragments>
       <command>Document.ЗаказПокупателя.StandardCommand.OpenList</command>
       <visible>
         <common>true</common>
@@ -37,6 +33,12 @@
     </visibilityFragments>
     <visibilityFragments>
       <command>Document.ВКМ_ОбслуживаниеКлиента.StandardCommand.OpenList</command>
+      <visible>
+        <common>true</common>
+      </visible>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>Document.ВКМ_ГрафикОтпусков.StandardCommand.OpenList</command>
       <visible>
         <common>true</common>
       </visible>
@@ -65,6 +67,22 @@
         <common>true</common>
       </visible>
     </visibilityFragments>
+    <visibilityFragments>
+      <command>Constant.ВКМ_ИдентификаторГруппыДляОповещения.StandardCommand.Open</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>Constant.ВКМ_НоменклатураАбонентскаяПлата.StandardCommand.Open</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>Constant.ВКМ_НоменклатураРаботыСпециалиста.StandardCommand.Open</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>Constant.ВКМ_ТокенУправленияТелеграмБотом.StandardCommand.Open</command>
+      <visible/>
+    </visibilityFragments>
   </commandsVisibility>
   <commandsPlacement>
     <placementFragments>
@@ -72,13 +90,16 @@
       <commands>Catalog.Организации.StandardCommand.OpenList</commands>
       <commands>Catalog.Контрагенты.StandardCommand.OpenList</commands>
       <commands>Catalog.ДоговорыКонтрагентов.StandardCommand.OpenList</commands>
-      <commands>Catalog.ВКМ_УведомленияТелеграмБоту.StandardCommand.OpenList</commands>
     </placementFragments>
     <placementFragments>
       <group>CommandGroup.Документы</group>
       <commands>Document.ЗаказПокупателя.StandardCommand.OpenList</commands>
       <commands>Document.РеализацияТоваровУслуг.StandardCommand.OpenList</commands>
       <commands>Document.ВКМ_ОбслуживаниеКлиента.StandardCommand.OpenList</commands>
+    </placementFragments>
+    <placementFragments>
+      <group>NavigationPanelSeeAlso</group>
+      <commands>Document.ВКМ_ГрафикОтпусков.StandardCommand.OpenList</commands>
     </placementFragments>
   </commandsPlacement>
   <commandsOrder>
@@ -87,13 +108,26 @@
       <commands>Catalog.Организации.StandardCommand.OpenList</commands>
       <commands>Catalog.Контрагенты.StandardCommand.OpenList</commands>
       <commands>Catalog.ДоговорыКонтрагентов.StandardCommand.OpenList</commands>
-      <commands>Catalog.ВКМ_УведомленияТелеграмБоту.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>CommandGroup.Документы</group>
       <commands>Document.ЗаказПокупателя.StandardCommand.OpenList</commands>
       <commands>Document.РеализацияТоваровУслуг.StandardCommand.OpenList</commands>
       <commands>Document.ВКМ_ОбслуживаниеКлиента.StandardCommand.OpenList</commands>
+    </orderFragments>
+    <orderFragments>
+      <group>NavigationPanelSeeAlso</group>
+      <commands>Document.ВКМ_ГрафикОтпусков.StandardCommand.OpenList</commands>
+    </orderFragments>
+    <orderFragments>
+      <group>ActionsPanelTools</group>
+      <commands>Constant.ВКМ_ИдентификаторГруппыДляОповещения.StandardCommand.Open</commands>
+      <commands>CommonForm.ВКМ_ФормаНастройкиКонстант.StandardCommand.Open</commands>
+      <commands>CommonForm.ВКМ_ФормаТелеграмБота.StandardCommand.Open</commands>
+      <commands>DataProcessor.ВКМ_МассовоеСозданиеАктов.StandardCommand.Open</commands>
+      <commands>Constant.ВКМ_НоменклатураАбонентскаяПлата.StandardCommand.Open</commands>
+      <commands>Constant.ВКМ_НоменклатураРаботыСпециалиста.StandardCommand.Open</commands>
+      <commands>Constant.ВКМ_ТокенУправленияТелеграмБотом.StandardCommand.Open</commands>
     </orderFragments>
   </commandsOrder>
 </cmi:CommandInterface>

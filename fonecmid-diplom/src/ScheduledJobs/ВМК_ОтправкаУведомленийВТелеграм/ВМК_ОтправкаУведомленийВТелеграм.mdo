@@ -3,10 +3,11 @@
   <name>ВМК_ОтправкаУведомленийВТелеграм</name>
   <synonym>
     <key>ru</key>
-    <value>ВМК отправка уведомлений в телеграм</value>
+    <value>Отправка уведомлений в телеграм (ВКМ)</value>
   </synonym>
   <methodName>CommonModule.ВКМ_ОчередьТелеграмСервер.ОтправитьОчередьСообщенийТелеграм</methodName>
   <use>true</use>
+  <predefined>true</predefined>
   <restartCountOnFailure>3</restartCountOnFailure>
   <restartIntervalOnFailure>10</restartIntervalOnFailure>
 </mdclass:ScheduledJob>

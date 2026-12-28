@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e008211e-e772-4989-bc8a-000b5622899a">
+  <name>ВКМ_ЧтениеОтчетаВыработкаСпециалиста</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение отчета выработка специалиста  (ВКМ)</value>
+  </synonym>
+</mdclass:Role>

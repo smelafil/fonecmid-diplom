@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d62a0d0a-0263-4fc5-8357-1277e1b39019">
+  <name>ВКМ_ЧтениеОтчетаРасходЗапланированныхОтпусков</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чтение отчета расход запланированных отпусков  (ВКМ)</value>
+  </synonym>
+</mdclass:Role>

@@ -10,7 +10,7 @@
   <name>ВКМ_НачислениеЗаработнойПлаты</name>
   <synonym>
     <key>ru</key>
-    <value>Начисление заработной платы (ВКМ)</value>
+    <value>Начисление зарплаты (ВКМ)</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <inputByString>Document.ВКМ_НачислениеЗаработнойПлаты.StandardAttribute.Number</inputByString>
@@ -20,15 +20,15 @@
   <fullTextSearch>Use</fullTextSearch>
   <objectPresentation>
     <key>ru</key>
-    <value>Начисление заработной платы</value>
+    <value>Начисление зарплаты</value>
   </objectPresentation>
   <extendedObjectPresentation>
     <key>ru</key>
-    <value>Начисление заработной платы</value>
+    <value>Начисление зарплаты</value>
   </extendedObjectPresentation>
   <listPresentation>
     <key>ru</key>
-    <value>Начисление заработной платы</value>
+    <value>Начисление зарплаты</value>
   </listPresentation>
   <numberType>String</numberType>
   <numberLength>9</numberLength>

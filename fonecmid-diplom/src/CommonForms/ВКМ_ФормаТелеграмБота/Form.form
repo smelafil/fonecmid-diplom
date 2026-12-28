@@ -7,6 +7,10 @@
   <items xsi:type="form:FormField">
     <name>ВКМ_ТокенУправленияТелеграмБотом</name>
     <id>1</id>
+    <title>
+      <key>ru</key>
+      <value>Токен управления телеграм ботом</value>
+    </title>
     <visible>true</visible>
     <enabled>true</enabled>
     <userVisible>
@@ -48,6 +52,10 @@
   <items xsi:type="form:FormField">
     <name>ВКМ_ИдентификаторГруппыДляОповещения</name>
     <id>4</id>
+    <title>
+      <key>ru</key>
+      <value>Идентификатор группы для оповещения</value>
+    </title>
     <visible>true</visible>
     <enabled>true</enabled>
     <userVisible>
