@@ -19,8 +19,20 @@
   <fullTextSearch>Use</fullTextSearch>
   <objectPresentation>
     <key>ru</key>
-    <value>Уведомления телеграм боту </value>
+    <value>Уведомление телеграм боту </value>
   </objectPresentation>
+  <extendedObjectPresentation>
+    <key>ru</key>
+    <value>Уведомление телеграм боту</value>
+  </extendedObjectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Уведомления телеграм боту</value>
+  </listPresentation>
+  <extendedListPresentation>
+    <key>ru</key>
+    <value>Уведомления телеграм боту</value>
+  </extendedListPresentation>
   <levelCount>2</levelCount>
   <foldersOnTop>true</foldersOnTop>
   <codeType>String</codeType>

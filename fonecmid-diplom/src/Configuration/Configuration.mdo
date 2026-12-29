@@ -877,11 +877,11 @@
   <commonModules>CommonModule.УправлениеПечатьюMSWordКлиент</commonModules>
   <commonModules>CommonModule.УправлениеПечатьюOOWriterКлиент</commonModules>
   <commonModules>CommonModule.УправлениеПечатьюВызовСервера</commonModules>
-  <commonModules>CommonModule.УправлениеПечатьюКлиент</commonModules>
   <commonModules>CommonModule.УправлениеПечатьюКлиентПереопределяемый</commonModules>
   <commonModules>CommonModule.УправлениеПечатьюКлиентСервер</commonModules>
   <commonModules>CommonModule.УправлениеПечатьюПереопределяемый</commonModules>
   <commonModules>CommonModule.УправлениеПечатьюРФ</commonModules>
+  <commonModules>CommonModule.УправлениеПечатьюКлиент</commonModules>
   <commonModules>CommonModule.УправлениеПечатьюСлужебный</commonModules>
   <commonModules>CommonModule.УправлениеПечатьюСлужебныйКлиент</commonModules>
   <commonModules>CommonModule.УправлениеСвойствами</commonModules>
@@ -895,8 +895,8 @@
   <commonModules>CommonModule.ФайловаяСистемаСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.ФизическиеЛицаКлиентСервер</commonModules>
   <commonModules>CommonModule.ФизическиеЛицаКлиентСерверЛокализация</commonModules>
-  <commonModules>CommonModule.ВКМ_ИнтеграцияСТелеграмСервер</commonModules>
-  <commonModules>CommonModule.ВКМ_ОчередьТелеграмСервер</commonModules>
+  <commonModules>CommonModule.ВКМ_ИнтеграцияСТелеграмВызовСервера</commonModules>
+  <commonModules>CommonModule.ВКМ_ОчередьТелеграмВызовСервера</commonModules>
   <commonModules>CommonModule.ВКМ_УправлениеПечатьюПереопределяемый</commonModules>
   <commonModules>CommonModule.ВКМ_УправлениеДоступомПереопределяемый</commonModules>
   <exchangePlans>ExchangePlan.ОбновлениеИнформационнойБазы</exchangePlans>

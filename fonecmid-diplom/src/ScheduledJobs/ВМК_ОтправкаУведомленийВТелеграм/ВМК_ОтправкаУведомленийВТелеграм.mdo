@@ -5,7 +5,7 @@
     <key>ru</key>
     <value>Отправка уведомлений в телеграм (ВКМ)</value>
   </synonym>
-  <methodName>CommonModule.ВКМ_ОчередьТелеграмСервер.ОтправитьОчередьСообщенийТелеграм</methodName>
+  <methodName>CommonModule.ВКМ_ОчередьТелеграмВызовСервера.ОтправитьОчередьСообщенийТелеграм</methodName>
   <use>true</use>
   <predefined>true</predefined>
   <restartCountOnFailure>3</restartCountOnFailure>
