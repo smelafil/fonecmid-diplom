@@ -29,4 +29,5 @@
   <content>Report.ВКМ_РасходЗапланированныхОтпусков</content>
   <content>Report.ВКМ_РасчетыССотрудниками</content>
   <content>Catalog.Пользователи</content>
+  <content>Catalog.ВКМ_Сотрудники</content>
 </mdclass:Subsystem>

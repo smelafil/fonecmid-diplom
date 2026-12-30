@@ -20,19 +20,23 @@
       </visible>
     </visibilityFragments>
     <visibilityFragments>
+      <command>Catalog.Номенклатура.StandardCommand.OpenList</command>
+      <visible>
+        <common>true</common>
+      </visible>
+    </visibilityFragments>
+    <visibilityFragments>
       <command>Document.ЗаказПокупателя.StandardCommand.OpenList</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>Document.ВКМ_ОбслуживаниеКлиента.StandardCommand.OpenList</command>
       <visible>
         <common>true</common>
       </visible>
     </visibilityFragments>
     <visibilityFragments>
       <command>Document.РеализацияТоваровУслуг.StandardCommand.OpenList</command>
-      <visible>
-        <common>true</common>
-      </visible>
-    </visibilityFragments>
-    <visibilityFragments>
-      <command>Document.ВКМ_ОбслуживаниеКлиента.StandardCommand.OpenList</command>
       <visible>
         <common>true</common>
       </visible>
@@ -90,12 +94,13 @@
       <commands>Catalog.Организации.StandardCommand.OpenList</commands>
       <commands>Catalog.Контрагенты.StandardCommand.OpenList</commands>
       <commands>Catalog.ДоговорыКонтрагентов.StandardCommand.OpenList</commands>
+      <commands>Catalog.Номенклатура.StandardCommand.OpenList</commands>
     </placementFragments>
     <placementFragments>
       <group>CommandGroup.Документы</group>
       <commands>Document.ЗаказПокупателя.StandardCommand.OpenList</commands>
-      <commands>Document.РеализацияТоваровУслуг.StandardCommand.OpenList</commands>
       <commands>Document.ВКМ_ОбслуживаниеКлиента.StandardCommand.OpenList</commands>
+      <commands>Document.РеализацияТоваровУслуг.StandardCommand.OpenList</commands>
     </placementFragments>
     <placementFragments>
       <group>NavigationPanelSeeAlso</group>
@@ -108,12 +113,13 @@
       <commands>Catalog.Организации.StandardCommand.OpenList</commands>
       <commands>Catalog.Контрагенты.StandardCommand.OpenList</commands>
       <commands>Catalog.ДоговорыКонтрагентов.StandardCommand.OpenList</commands>
+      <commands>Catalog.Номенклатура.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>CommandGroup.Документы</group>
       <commands>Document.ЗаказПокупателя.StandardCommand.OpenList</commands>
-      <commands>Document.РеализацияТоваровУслуг.StandardCommand.OpenList</commands>
       <commands>Document.ВКМ_ОбслуживаниеКлиента.StandardCommand.OpenList</commands>
+      <commands>Document.РеализацияТоваровУслуг.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>NavigationPanelSeeAlso</group>

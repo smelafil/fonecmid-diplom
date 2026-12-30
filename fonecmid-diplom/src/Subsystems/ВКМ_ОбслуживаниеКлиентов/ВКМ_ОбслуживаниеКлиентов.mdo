@@ -27,4 +27,5 @@
   <content>Constant.ВКМ_ИдентификаторГруппыДляОповещения</content>
   <content>Constant.ВКМ_НоменклатураАбонентскаяПлата</content>
   <content>Document.ВКМ_ГрафикОтпусков</content>
+  <content>Catalog.Номенклатура</content>
 </mdclass:Subsystem>

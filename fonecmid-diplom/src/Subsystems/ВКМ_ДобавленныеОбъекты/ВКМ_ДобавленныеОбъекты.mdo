@@ -42,4 +42,5 @@
   <content>Report.ВКМ_РасчетыССотрудниками</content>
   <content>Report.ВКМ_РасходЗапланированныхОтпусков</content>
   <content>AccumulationRegister.ВКМ_ЗапланированныеОтпуска</content>
+  <content>Catalog.ВКМ_Сотрудники</content>
 </mdclass:Subsystem>

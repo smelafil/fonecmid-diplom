@@ -3,6 +3,10 @@
   <commandsVisibility>
     <visibilityFragments>
       <command>Catalog.Пользователи.StandardCommand.OpenList</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>Catalog.ВКМ_Сотрудники.StandardCommand.OpenList</command>
       <visible>
         <common>true</common>
       </visible>
@@ -90,6 +94,7 @@
     <placementFragments>
       <group>CommandGroup.Справочники</group>
       <commands>Catalog.Пользователи.StandardCommand.OpenList</commands>
+      <commands>Catalog.ВКМ_Сотрудники.StandardCommand.OpenList</commands>
     </placementFragments>
     <placementFragments>
       <group>CommandGroup.Документы</group>
@@ -120,6 +125,7 @@
     <orderFragments>
       <group>CommandGroup.Справочники</group>
       <commands>Catalog.Пользователи.StandardCommand.OpenList</commands>
+      <commands>Catalog.ВКМ_Сотрудники.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>CommandGroup.Документы</group>
